@@ -82,3 +82,7 @@ msgctxt ""
 "wizard_button:product.cost.plan.calc_margins_from_list_price,start,end:"
 msgid "Cancel"
 msgstr "Cancel·lat"
+
+msgctxt "model:product.cost.plan.calc_margins_from_list_price.start,string:"
+msgid "Product Cost Plan Calc Margins From List Price Start"
+msgstr "Inici del càlcul de marges a partir del preu de venda"
